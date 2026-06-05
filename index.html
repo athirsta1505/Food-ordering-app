@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Food Order App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>🍽 Food Ordering App</header>
+
+<!-- SIGN IN -->
+<div id="signin" class="container active center">
+  <h1>Sign In</h1>
+  <input id="name" placeholder="Name"><br>
+  <input id="email" placeholder="Email"><br>
+  <input id="pass" type="password" placeholder="Password"><br>
+  <button onclick="register()">Sign In</button>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="container center">
+  <h1>Login</h1>
+  <input id="loginEmail" placeholder="Email"><br>
+  <input id="loginPass" type="password" placeholder="Password"><br>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="container center">
+  <h1>Home</h1>
+  <button onclick="show('veg')" style="padding:55px 120px; font-size:150;">Veg</button>
+  <button onclick="show('nonveg')"style="padding:55px 120px; font-size:150;">Non Veg</button>
+  <button onclick="show('juice')"style="padding:55px 120px; font-size:150;">Juice</button>
+  <button onclick="show('icecream')" style="padding:55px 120px; font-size:150;">Ice cream</button>
+  <button onclick="show('cakes')" style="padding:55px 120px; font-size:150;">Cake</button>
+  <button onclick="show('contact')" style="padding:55px 120px; font-size:150;">Contact</button>
+</div>
+
+<!-- ADDRESS -->
+<div id="address" class="container center">
+  <h2>📍 Enter Address & Phone</h2>
+  <textarea id="addr" placeholder="Enter Address"></textarea><br>
+  <input id="phone" placeholder="Phone Number"><br>
+  <button onclick="confirmOrder()">Confirm Order</button>
+  <button onclick="show('home')">Back</button>
+</div>
+
+<!-- SUCCESS -->
+<div id="success" class="container center">
+  <h2>🎉 Order Submitted Successfully!</h2>
+  <button onclick="show('home')">Back to Home</button>
+  <button onclick="show('veg')">Back to Order</button>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="container center">
+  <h2>📞 Contact</h2>
+  <p>9876543210</p>
+  <p>foodapp@gmail.com</p>
+  <button onclick="show('home')">Back to Home</button>
+</div>
+
+<!-- FOOD SECTION -->
+<div id="veg" class="container"></div>
+<div id="nonveg" class="container"></div>
+<div id="juice" class="container"></div>
+<div id="icecream" class="container"></div>
+<div id="cakes" class="container"></div>
+<script src="script.js"></script>
+</body>
+</html>
